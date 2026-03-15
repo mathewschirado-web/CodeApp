@@ -1,0 +1,24 @@
+{
+  "name": "expenseapp-api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "func start --typescript",
+    "lint": "eslint . --ext .ts"
+  },
+  "dependencies": {
+    "mssql": "^9.1.1"
+  },
+  "devDependencies": {
+    "@azure/functions": "^4.0.1",
+    "@types/node": "^20.11.0",
+    "eslint": "^8.58.0",
+    "eslint-config-standard-with-typescript": "^27.0.1",
+    "eslint-plugin-import": "^2.29.4",
+    "eslint-plugin-n": "^16.0.0",
+    "eslint-plugin-promise": "^6.1.1",
+    "typescript": "^5.4.0"
+  }
+}

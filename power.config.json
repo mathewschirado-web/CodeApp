@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "appId": "a55ddce0-fed9-49fa-9f10-7704e999a8d9",
+  "appDisplayName": "Expense App",
+  "region": "prod",
+  "environmentId": "637b97a4-7c70-eb83-b6eb-c650bf25dc19",
+  "description": "",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}

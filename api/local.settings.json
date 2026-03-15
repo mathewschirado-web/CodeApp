@@ -1,0 +1,8 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "SQL_CONNECTION_STRING": "Server=tcp:blcjmolw7a3unghf75ucsitule-agnm62hbjmwujbvjnewxxukuvy.database.fabric.microsoft.com,1433;Database=CodeAppSQL-050770ec-1870-4481-a4b9-a78bdc53120f;User ID=<YOUR_USER>;Password=<YOUR_PASSWORD>;Encrypt=true;TrustServerCertificate=false;Connection Timeout=30;"
+  }
+}
